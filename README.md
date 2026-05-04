@@ -19,7 +19,8 @@ HTML, CSS, JavaScript, PHP, MySQL
    C:\wamp64\www\ecommerce-project  
 4. Open browser and go to:  
    http://localhost/ecommerce-project/index.php 
-5. The home page (index.php) will open automatically  
+5. The home page (index.php) will open automatically
+6. 5.	Log in as admin using email: admin@ecommerce.com and password: pass123
 
 ## Team Members
 1.AROUR aouaouche soundous
